@@ -2,27 +2,27 @@ class Suve < Formula
   desc "Git-like CLI/GUI for AWS Parameter Store and Secrets Manager"
   homepage "https://github.com/mpyw/suve"
   license "MIT"
-  version "1.10.3"
+  version "1.11.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mpyw/suve/releases/download/v1.10.3/suve_1.10.3_darwin_arm64.tar.gz"
-      sha256 "89d2bdb0b9d63726409dcdb113afd11fa6e3f2d80efbcb135b7814b0a8bd7d27"
+      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_darwin_arm64.tar.gz"
+      sha256 "08fdfd41f9a79c8285a0eefb39a2601a263fd5984409a82e0e4f38a205376c18"
     end
     on_intel do
-      url "https://github.com/mpyw/suve/releases/download/v1.10.3/suve_1.10.3_darwin_amd64.tar.gz"
-      sha256 "87fe99deea618e2872bbea999e0ca8beac7a6fd88b00135ee3a18b25341142d2"
+      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_darwin_amd64.tar.gz"
+      sha256 "8b68ee5155e608ca1dadebbcecba3e93c10a7df94395a080f4cce71bbc140662"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpyw/suve/releases/download/v1.10.3/suve_1.10.3_linux_arm64.tar.gz"
-      sha256 "111a7d16a3a612fc7a1520a8259ab7e1f212ce07e5c7023d19eedd275ae47561"
+      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_linux_arm64.tar.gz"
+      sha256 "5f62c1a399444f70f10494faa11994da5f751793bc2c9246a722f24ff29093cb"
     end
     on_intel do
-      url "https://github.com/mpyw/suve/releases/download/v1.10.3/suve_1.10.3_linux_amd64.tar.gz"
-      sha256 "dbbd27f9e5964835821ca53a55e88ee83e88b214b34b2b79fbfcd6748bdfcaca"
+      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_linux_amd64.tar.gz"
+      sha256 "75ff854ad6a45ea96926a1fb8c786871aee2e258ec39ea63c3cc779d3492a4ba"
     end
 
     depends_on "gtk+3"
@@ -38,7 +38,7 @@ class Suve < Formula
   def caveats
     on_linux do
       <<~EOS
-        This formula installs the GUI version which requires GTK3 and WebKit2GTK.
+        This formula installs the GUI version which requires GTK4 and webkitgtk-6.0.
         If you only need CLI functionality, install suve-cli instead:
           brew install mpyw/tap/suve-cli
       EOS
