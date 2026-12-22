@@ -2,27 +2,27 @@ class Babelart < Formula
   desc "Turn images into search queries that draw them in the Library of Babel"
   homepage "https://github.com/mpyw/babelart"
   license "MIT"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mpyw/babelart/releases/download/v0.1.0/babelart_0.1.0_darwin_arm64.tar.gz"
-      sha256 "8d04360d855fc89790b150d4a8bba47415f3be5e64c35e1c7c726274b976ff0a"
+      url "https://github.com/mpyw/babelart/releases/download/v0.2.0/babelart_0.2.0_darwin_arm64.tar.gz"
+      sha256 "751d6b1027509b2589dec9a0ee7883e1c7fbd596f768012b402f5adace6d7172"
     end
     on_intel do
-      url "https://github.com/mpyw/babelart/releases/download/v0.1.0/babelart_0.1.0_darwin_amd64.tar.gz"
-      sha256 "6fe27690bff0d2f69d4c46bd0cf2255629b0940e51afaa5bf08dd4dea5c17c29"
+      url "https://github.com/mpyw/babelart/releases/download/v0.2.0/babelart_0.2.0_darwin_amd64.tar.gz"
+      sha256 "c2cf15140d23a3ebf20a7a7b2e1161b2be2f58431360931796ee0b3cd131ca6f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpyw/babelart/releases/download/v0.1.0/babelart_0.1.0_linux_arm64.tar.gz"
-      sha256 "103abce53b976a90f4841034dc6c1266b58c4a272b304dcd5bed93bee68628e9"
+      url "https://github.com/mpyw/babelart/releases/download/v0.2.0/babelart_0.2.0_linux_arm64.tar.gz"
+      sha256 "accc27dc57a230d9630b92be0c74c32ae87387ec44060f29c343fbaa55ab97ba"
     end
     on_intel do
-      url "https://github.com/mpyw/babelart/releases/download/v0.1.0/babelart_0.1.0_linux_amd64.tar.gz"
-      sha256 "b877002cb431d3a85770c90ac8080229a023baa35b30bcdecb698fcd95fc0459"
+      url "https://github.com/mpyw/babelart/releases/download/v0.2.0/babelart_0.2.0_linux_amd64.tar.gz"
+      sha256 "2b3bfd78fbe78dd9fe7e80033b6753d6cc82f80fa1126de944f8845a596764f6"
     end
   end
 
