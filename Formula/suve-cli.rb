@@ -2,27 +2,27 @@ class SuveCli < Formula
   desc "Git-like CLI for AWS Parameter Store and Secrets Manager (CLI-only)"
   homepage "https://github.com/mpyw/suve"
   license "MIT"
-  version "1.11.0"
+  version "1.12.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_darwin_arm64.tar.gz"
-      sha256 "08fdfd41f9a79c8285a0eefb39a2601a263fd5984409a82e0e4f38a205376c18"
+      url "https://github.com/mpyw/suve/releases/download/v1.12.0/suve_1.12.0_darwin_arm64.tar.gz"
+      sha256 "bae038aae9d94acff7b7c0e2f9e8b2ab3129d8e67bc2deafe1ca84d226915dc4"
     end
     on_intel do
-      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_darwin_amd64.tar.gz"
-      sha256 "8b68ee5155e608ca1dadebbcecba3e93c10a7df94395a080f4cce71bbc140662"
+      url "https://github.com/mpyw/suve/releases/download/v1.12.0/suve_1.12.0_darwin_amd64.tar.gz"
+      sha256 "5086a513f7bcc25e6b28b0470e4e9f68b8f017ae32c7a5eada1a94dff543ea1b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve-cli_1.11.0_linux_arm64.tar.gz"
-      sha256 "e30eb989e8e449e27a97afbc62a94734bb705335e2a551847487ce3ee45ad87b"
+      url "https://github.com/mpyw/suve/releases/download/v1.12.0/suve-cli_1.12.0_linux_arm64.tar.gz"
+      sha256 "8a60251fdfd727e31058ff401e2d70dba3788168c1f30a21b65939aa0a55f66c"
     end
     on_intel do
-      url "https://github.com/mpyw/suve/releases/download/v1.11.0/suve-cli_1.11.0_linux_amd64.tar.gz"
-      sha256 "801c7704455acc2910abd804fe0ede93dbd6f2926c9a4a6953907fffc3abd3e5"
+      url "https://github.com/mpyw/suve/releases/download/v1.12.0/suve-cli_1.12.0_linux_amd64.tar.gz"
+      sha256 "7d2ecc7f83b559bfbf86138b9f2cfee973a32daf8ec2051073fa8eb095c8c55c"
     end
   end
 
